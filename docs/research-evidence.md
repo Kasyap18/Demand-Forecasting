@@ -33,3 +33,93 @@ Before using a source in a formal report, verify its full bibliographic details 
 ## Responsible use
 
 Do not turn a broad industry estimate into a claim about this project. Do not report stockout cost, overstock cost, inventory turnover, service level, or forecast accuracy benchmarks without stating the metric definition, period, scope, and source.
+
+
+## Verified source entry — IHL inventory distortion 2023
+
+- Report: Retail Inventory Distortion: The Good, the Bad, and the Ugly.
+- Research organization: IHL Group.
+- Hosting website: Blue Yonder.
+- Scope: Worldwide retail; 2023 projections.
+- Total inventory distortion: US$1.77 trillion.
+- Out-of-stocks: Approximately US$1.2 trillion.
+- Overstocks: US$562 billion.
+- Source: https://blueyonder.com/resources/retail-inventory-distortion-report
+- Location: Linked report introduction, printed page 2.
+- Accessed: 2026-11-12.
+- Verification: Landing page and report introduction checked.
+  Full methodology and sample size not yet verified.
+- Limitation: Industry estimates, not M5 results or guaranteed
+  savings. Do not treat all costs as caused by forecasting errors.
+- Project use: Historical context for the business problem.
+
+
+## Verified source entry — M5 competition overview
+
+- Title: Introduction to the M5 forecasting competition Special Issue.
+- Authors: Spyros Makridakis, Fotios Petropoulos, Evangelos Spiliotis.
+- Year: 2022.
+- Journal: International Journal of Forecasting, 38(4), 1279–1282.
+- Article type: Editorial overview.
+- DOI: https://doi.org/10.1016/j.ijforecast.2022.04.005
+- Accessible text: https://pmc.ncbi.nlm.nih.gov/articles/PMC9232271/
+- Accessed: 2026-11-12.
+
+### Findings relevant to this project
+
+M5 involves daily retail sales, intermittent demand, and hierarchical
+series whose lowest level is an individual product at a store.
+It also provides explanatory information such as prices and events.
+
+The article explains the value of comparing forecasting methods
+under common data, metrics, and evaluation conditions.
+
+### Verification and limitations
+
+Bibliographic details and relevant discussion in Sections 1 and 2
+were checked against the accessible article.
+
+This overview does not establish a universal forecast-accuracy target.
+Results from one competition may not generalize to other datasets.
+
+### Project use
+
+Supports the dataset choice, item-store forecasting level, attention
+to zero-sales patterns, and consistent model-comparison rules.
+
+
+## Verified source entry — U.S. retail inventory-to-sales context
+
+- Report / Dataset: Monthly Retail Trade Survey (MRTS) — Inventories-to-Sales Ratios.
+- Organization: U.S. Census Bureau (mirrored on FRED, Federal Reserve Bank of St. Louis).
+- Scope: U.S. retail trade macro benchmarks (total retail `MRTSIR44000USS`, food & beverage `MRTSIR445USS`, general merchandise `MRTSIR452USS`).
+- Metric meaning: Measures how many months of inventory retailers hold relative to monthly sales (the inverse of monthly inventory turnover). Lower ratios mean faster stock movement, and grocery/food stores hold less inventory relative to sales than general merchandise or apparel.
+- Source: https://www.census.gov/retail/mrts/about_the_surveys.html
+- Accessed: 2026-12-10.
+- Verification: Official Census MRTS survey documentation and FRED series identifiers checked.
+- Limitation: Macro U.S. industry ratios do not translate directly into item-store inventory targets or M5 stockout/overstock numbers.
+- Project use: Business context for why inventory speed differs across retail categories.
+
+
+## Verified source entry — M5 forecast accuracy and model comparison
+
+- Title: M5 accuracy competition: Results, findings and conclusions.
+- Authors: Spyros Makridakis, Evangelos Spiliotis, Vassilios Assimakopoulos.
+- Year: 2022.
+- Journal: International Journal of Forecasting, 38(4), 1346–1364.
+- DOI: https://doi.org/10.1016/j.ijforecast.2021.11.013
+- Accessed: 2026-12-10.
+
+### Findings relevant to this project
+
+Across 42,840 hierarchical Walmart retail time series evaluated with WRMSSE, global machine-learning models (especially LightGBM) and ensembles consistently outperformed traditional univariate statistical baselines by learning shared patterns across products, stores, prices, and calendar events.
+
+### Verification and limitations
+
+Bibliographic details and competition findings checked against published summaries of the paper.
+
+WRMSSE is competition-specific and weights series across hierarchy levels; it does not define a universal WAPE or MAE percentage target for every retail dataset.
+
+### Project use
+
+Supports our plan to benchmark simple baselines first, then test global ML models (such as LightGBM) with price and calendar features.
