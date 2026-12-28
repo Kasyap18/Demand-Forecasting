@@ -16,13 +16,22 @@ This log records decisions that affect the project design.
 
 ## Decisions still needed
 
-- Review WAPE suitability during data exploration and freeze the evaluation plan before model comparisons.
+- Confirm whether planners can supply a list of upcoming product-store launches.
 - Confirm the dashboard technology.
 - Confirm whether a real inventory dataset will be added.
 - Confirm whether simulated purchasing is required.
 - Confirm project owners, reviewers, schedule, and compute limits.
 
 
+
+## Phase 2 working defaults
+
+Use the [evaluation dates](evaluation-plan.md) and review WAPE with MAE,
+signed bias, equal-weight RMSSE and segment results. Compare the cold-start
+median against zero using only information available at each cutoff.
+The [Phase 2 report](phase-2.md) explains
+the listing proxy, sales groups and review thresholds. These are project
+assumptions that can be revised before comparing models.
 
 ## Phase 1 technical setup
 

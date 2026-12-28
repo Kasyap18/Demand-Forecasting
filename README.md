@@ -17,7 +17,7 @@ This project estimates future daily sales for item-store pairs using the M5 reta
 | Starting dataset | M5 retail forecasting dataset |
 | Evaluation | Chronological backtesting and segment analysis |
 | Primary users | Meera, demand planner; Rahul, business manager |
-| Current stage | Phase 1 project foundation |
+| Current stage | Phase 2 complete, ready for baseline forecasting |
 
 ## What we are building
 
@@ -98,7 +98,23 @@ into data/raw/, then run:
 ```
 
 These checks verify setup integration and basic data access.
-Full data validation and forecasting are not implemented yet.
+
+## Phase 2 exploration and validation
+
+Run the full checks, generate the training data and charts, then run the tests.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/run_phase2.py
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Read the [validation report](docs/phase-2.md) and [data dictionary](docs/data-dictionary.md).
+Open the [EDA notebook](notebooks/eda/phase2.ipynb) with the project environment
+and run the cells in order. Generated files stay local. The default analysis
+ends on January 31, 2016 to reserve four 28-day periods for evaluation.
+Sections 8–12 cover price gaps, recovery, price sensitivity, cold starts
+and scoring. A separate retrospective report checks the first appearance
+of the eight unlisted pairs during backtesting. Keep its dates out of forecasts.
 
 ## Working safely
 
@@ -114,11 +130,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the short contribution rules and the 
 
 ## Current next steps
 
-1. Finalize the evaluation metrics and their definitions.
-2. Complete the research evidence register with verified sources.
-3. Review Phase 1 deliverables and remaining setup documentation.
-4. Begin Phase 2 data exploration and full data validation.
-5. Implement baseline forecasting after data validation.
+1. Implement naive, weekly seasonal-naive and moving-average baselines.
+2. Compare them on the dates in the [evaluation plan](docs/evaluation-plan.md).
+3. Report errors and bias by demand group, category and store.
 
 
 ## License and data

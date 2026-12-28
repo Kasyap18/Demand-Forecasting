@@ -10,7 +10,9 @@ Raw, interim, and processed data are excluded from Git by default. The repositor
 
 ## M5 data requirements
 
-The initial pipeline expects the M5 sales, calendar, product, store, and price files. Exact filenames depend on the download package and must be recorded after download.
+The pipeline expects calendar.csv, sales_train_evaluation.csv and sell_prices.csv in raw/.
+The sales table includes product and store identifiers. See the
+[data dictionary](../docs/data-dictionary.md) for keys and processed files.
 
 The data checks must validate item-store-date keys, dates, sales values, joins, missing values, long runs of zeros, and possible future leakage.
 

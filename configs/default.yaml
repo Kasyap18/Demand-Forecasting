@@ -10,6 +10,11 @@ forecast:
   horizon_days: 28
   random_seed: 42
 
+exploration:
+  backtest_windows: 3
+  long_zero_days: 28
+  price_change_percent: 50
+
 logging:
   level: INFO
 
